@@ -1,0 +1,11 @@
+Employee name,Year of experience,Appraisal 1,Appraisal 2,Appraisal 3,Skills,Key projects,Duration in the current role,Bench duration,When the candidate will be available
+Abhijit,2.5,0.7,0.85,0.7,"PYTHON,JAVA","SVO,Churn",2,1.5,2024-08-28 0:00:00
+Lavanya,4,0.85,1,1,"C,C++/C#","Daffodil,Churn,Shipping scheduling,Vessel planning",4,1,2024-09-13 0:00:00
+Siva,7.5,1,0.7,0.7,"R,C++/C#,PYTHON,JAVA","Churn project,SVO",5,2,2024-08-30 0:00:00
+Akanksha,4,1,0.95,0.8,"TABLEU,R,PYTHON","Churn project,Vision+,Optilink,WFO",4,1,2024-08-28 0:00:00
+Sazid,7,1,0.8,1,"TABLEU,JAVA,PYTHON,C++/C#","Shipping scheduling,Churn project,CRM,Daffodil",5,2,2024-08-28 0:00:00
+Anuj,6.5,0.95,0.8,0.95,"TABLEU,C++/C#,R","Vision+,WFO",4,0,2024-08-17 0:00:00
+Praveen,6,0.85,0.95,1,"C,PYTHON","Daffodil,Churn project",2,0.5,2024-08-21 0:00:00
+Esha,4,0.95,0.8,0.8,"PYTHON,R,JAVA","Shipping scheduling,CRM,Vessel planning",3,1,2024-09-20 0:00:00
+Nanda,4,0.8,0.95,0.85,"R,TABLEU,JAVA,C++/C#","WFO,Optilink,Vision+",1,0.5,2024-08-28 0:00:00
+Shalini,3.5,0.7,0.85,0.75,"JAVA,PYTHON","Optilink,Churn project,Vega",1,1,2024-08-28 0:00:00
